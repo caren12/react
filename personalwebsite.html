@@ -1,0 +1,75 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>My Portfolio</title>
+</head>
+
+<body class="bg-pink-200">
+    <!-- Nav Bar-->
+     <nav>
+        <div class="justify-between flex items-center p-4 bg-pink-100">
+            <div class="text-2xl font-bold text-pink-600 [text-shadow:_1px_1px_2px_rgba(0,0,0,0.3)]">My Personal
+                 Website</div>
+            <div class="space-x-4">
+                <a href="#home" class="text-pink-600 hover:text-pink-800: font-semibold">Home</a>
+                <a href="#about" class="text-pink-600 hover:text-pink-800: font-semibold">About</a>
+                <a href="#contact" class="text-pink-600 hover:text-pink-800: font-semibold">Contact</a>
+            </div>  
+        </nav>
+             
+<!-- Hero section -->
+ 
+ <section>
+  <!--Left side column -->  
+    <div 
+    class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center p-8">
+    <div>
+    <h1 class="text-4xl font-bold text-purple-950 mb-3 ">Welcome to My Portfolio</h1>
+    <p class= "font-semibold text-3xl text-pink-600 text-left">Introduction</p>
+    
+    <p class="text-purple-950 mt-4 text-lg text-left ">Hi! my name is Caren Jerop Chemjor, a passionate Software 
+            Developer with a love for creating beautiful and functional websites. 
+            This is my personal portfolio where I showcase my projects and skills.</p>
+
+    <div
+    class= "font-semibold text-3xl text-pink-600 text-left">
+    <h2 class="mt-6 mb-3">Skills</h2>
+    <div>
+        <div class="bg-pink-600 mb-4"></div>
+        <ul class="list-disc list-inside text-purple-950 text-lg">
+            <li>HTML, CSS, JavaScript</li>
+            <li>React, Tailwind CSS</li>
+            <li>Node.js, Express</li>
+            <li>Python, Django</li>
+            <li>Git, GitHub</li>
+        </div>
+        </ul>
+
+
+    </div>
+
+
+
+    </div>
+
+    <!--Right side -->
+    <div class="hidden md:block border-l-2 border-pink-600 pl-12 h-full min-h-screen">
+        
+        <h3 class="text-2xl font-bold text-pink-600 mb-4">Projects</h3>
+        <p class="text-purple-950 text-lg mb-4">Here are some of my recent projects:</p>
+        <ul class="list-disc list-inside text-purple-950 text-lg">
+            <li><strong> <a href="#Project 1" class="text-pink-600 hover:text-pink-800">Project 1:</a></strong> A personal blog built with React and Tailwind CSS.</li>
+            <li><strong> <a href="#Project 2" class="text-pink-600 hover:text-pink-800">Project 2:</a></strong> An e-commerce website developed using Node.js and Express.</li>
+            <li><strong> <a href="#Project 3" class="text-pink-600 hover:text-pink-800">Project 3:</a></strong> A portfolio website created with Django and Bootstrap.</li>
+        </ul>
+    </div>
+    </div>
+
+ </section>
+
+</body>
+</html>
